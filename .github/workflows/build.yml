@@ -1,4 +1,4 @@
-name: Build
+name: Build 1
 on:
   push:
   workflow_dispatch:
@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o mowziescorpses-github-full.zip -x '.github/*'
+        run: unzip -o mowziescorpses-github-full1.zip -x '.github/*'
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -20,5 +20,5 @@ jobs:
       - run: gradle build --stacktrace
       - uses: actions/upload-artifact@v4
         with:
-          name: mowziescorpses
+          name: mowziescorpses1
           path: build/libs/*.jar
